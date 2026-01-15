@@ -1,0 +1,510 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #bef6b7;
+}
+
+.nav {
+    background-color: rgb(26, 71, 42);
+    display: flex;
+    justify-content: center;
+    align-items: center;     
+    position: fixed;
+    width: 100%;
+    height: 80px;
+    z-index: 1000;
+}
+
+a {
+    color: white;
+    margin-right: 40px;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+a:hover {
+    background-color: rgb(45, 134, 89);
+    text-decoration: underline;
+    padding: 10px 20px; 
+    border-radius: 8px;   
+}
+
+.tD {
+    position: relative;
+    width: 100%;
+}
+
+.anhDau {
+    display: block;
+    height: 230px;
+    width: 100%;
+}
+
+.tD1 {
+    position: absolute;
+    top: 50%;           
+    left: 50%;          
+    transform: translate(-50%, -50%);
+    font-size: 50px;
+}
+
+.tD2 {
+    position: absolute;
+    top: 80%;           
+    left: 50%;          
+    transform: translate(-50%, -50%);
+    font-size: 24px;
+}
+
+.tB {
+    position: relative;
+    width: 100%;
+}
+
+.anh2 {
+    height: 900px;
+    width: 1200px;
+    position: relative;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 10px;
+}
+
+.anh3 {
+    height: 550px;
+    width: 400px;
+    position: absolute;
+    top: 40%;           
+    left: 50%;          
+    transform: translate(-50%, -50%);
+    font-size: 50px;
+    border-radius: 10px;
+    transition: transform 1s ease;
+}
+
+.anh3:hover {
+    transform: translate(-50%, -50%) scale(1.1);
+    cursor: pointer;
+}
+
+.tB1 {
+    position: absolute;
+    top: 80%;           
+    left: 50%;          
+    transform: translate(-50%, -50%);
+    font-size: 50px;
+    color: white;
+}
+
+.tB2 {
+    position: absolute;
+    top: 90%;           
+    left: 50%;          
+    transform: translate(-50%, -50%);
+    font-size: 25px;
+    color: white;
+}
+
+.main-container {  
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;     
+    padding: 20px;
+}
+
+.card {                
+    max-width: 1200px; 
+    background-color: white;
+    padding: 40px;
+    border-radius: 10px;
+}
+
+.title {
+    color: #1A472A;
+    border-right: 5px solid #2D8659;
+    padding-left: 15px;
+    margin-bottom: 25px;
+    font-size: 30px;
+}
+
+.content p {
+    color: #668E47;
+    margin-bottom: 15px;
+}
+
+.note-box {
+    background-color: #fff9e6;
+    border-left: 5px solid #ffcc00;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    margin-top: 30px;
+    border-radius: 4px;
+}
+
+.note-box p {
+    margin: 0;
+    color: #668E47;
+    font-size: 0.95em;
+}
+
+.icon {
+    margin-right: 10px;
+}
+
+.main-container1 {  
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;     
+    padding: 20px;
+}
+
+.card1 {
+    width: 100%;
+    max-width: 1200px; 
+    background-color: white;
+    padding: 40px;
+    border-radius: 15px;
+}
+
+.title1 {
+    color: #1A472A;
+    border-right: 5px solid #2D8659;
+    padding-left: 15px;
+    margin-bottom: 25px;
+    font-size: 30px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+thead {
+    background-color: #1A472A;
+    color: white;
+}
+
+th, td {
+    text-align: left;
+    padding: 15px;
+    border-bottom: 1px solid #eeeeee;
+}
+
+td {
+    color: #668E47;
+    font-size: 20px;
+}
+
+td:nth-child(2) {
+    color: #2e7d32;
+    font-weight: 500;
+}
+
+tbody tr:hover {
+    background-color: #F5F5F5;
+}
+
+.schedule-card {
+    width: 100%;
+    max-width: 1200px;
+    background-color: white;
+    padding: 40px;
+    border-radius: 15px;
+    position: relative;
+    margin: 20px auto;
+}
+
+.schedule-card::after {
+    position: absolute;
+    top: 40px;
+    right: 30px;
+    width: 6px;
+    height: 60px;
+    background-color: #2e7d32;
+}
+
+.title2 {
+    color: #1A472A;
+    font-size: 28px;
+    margin-bottom: 30px;
+    display: flex;
+    align-items: center;
+    padding-bottom: 10px;
+    border-right: 5px solid #2D8659;
+}
+
+.section-title {
+    color: #2D8659;
+    font-size: 18px;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    padding: 15px 0;
+    border-bottom: 1px dotted #ccc;
+    color: #668E47;
+    font-size: 15px;
+}
+
+li:last-child {
+    border-bottom: none;
+}
+
+li strong {
+    color: #668E47;
+}
+
+li::before {
+    content: "•";
+    color: #668E47;
+    font-weight: bold;
+    display: inline-block; 
+    width: 1em;
+    margin-left: 5px;
+}
+
+.card1 table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.card1 thead {
+    background-color: #1A472A;
+    color: white;
+}
+
+.card1 th, .card1 td {
+    text-align: left;
+    padding: 15px;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.card1 td {
+    color: #2d6a4f;
+    font-size: 18px;
+}
+
+.achievement-container {
+    width: 100%;
+    max-width: 1200px;
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    margin: 20px auto;
+}
+
+.achievement-title {
+    color: #1A472A;
+    border-right: 5px solid #2D6A4F;
+    padding-right: 15px;
+    margin-bottom: 25px;
+    font-size: 30px;
+    display: block;
+}
+
+.achievement-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    border: 1px solid #ddd;
+}
+
+.achievement-table thead th {
+    background-color: #1A472A;
+    color: white;
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+.achievement-table td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    color: #668E47;
+    text-align: left;
+}
+
+.achievement-table td:first-child, 
+.achievement-table td:nth-child(3) {
+    text-align: left;
+}
+
+.achievement-table tfoot td {
+    background-color: #f8f9fa;
+    text-align: center !important;
+    font-weight: bold;
+    color: #668E47;
+    padding: 15px;
+}
+
+.achievement-table tbody tr:hover {
+    background-color: #f1f1f1;
+}
+
+.table-explanation {
+    background-color: #FFF3CD; 
+    border-left: 5px solid #ffcc00;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 4px;
+    line-height: 1.6;
+}
+
+.table-explanation p {
+    color: #668E47;
+    margin-bottom: 10px;
+    font-size: 25px;
+}
+
+.table-explanation ul {
+    list-style: none;
+    padding: 0;
+}
+
+.table-explanation li {
+    color: #668E47;
+    font-size: 20px;
+    border-bottom: none;
+    padding: 5px 0;
+}
+
+.table-explanation li strong {
+    color: #668E47;
+}
+
+.table-explanation li::before {
+    content: none;
+}
+
+.registration-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;        
+    padding: 40px 20px;     
+}
+
+.form-card {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 1200px;
+}
+
+.h2_1 {
+    color: #1A472A;
+    margin-bottom: 5px;
+    border-bottom: 3px solid #8bc34a;
+    padding-bottom: 10px;
+}
+
+.subtitle {
+    font-size: 13px;
+    color: #66b032;
+    margin-bottom: 20px;
+}
+
+form {
+    background-color: #9fafff;
+    padding: 25px;
+    border-radius: 8px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    color: white;
+    font-weight: bold;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+textarea {
+    height: 100px;
+    resize: vertical;
+}
+
+.checkbox-group {
+    color: white;
+    display: flex;
+    gap: 15px;
+}
+
+.checkbox-group label {
+    font-weight: normal;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.submit-btn {
+    background-color: #1a472a;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.submit-btn:hover {
+    background-color: #0d2e1b;
+}
+
+.footer {
+  background-color: #0d3b1b;
+  color: #ffffff;           
+  padding: 30px 0;         
+  text-align: center;      
+  line-height: 1.8;        
+}
+
+.footer a {
+  color: #4ade80;           
+  text-decoration: none; 
+  transition: color 0.3s; 
+}
+
+.footer a:hover {    
+  text-decoration: underline;
+}
+
+.social-links {
+  margin-top: 10px;
+}
+
+.social-links a {
+  margin: 0 5px;            
+}
